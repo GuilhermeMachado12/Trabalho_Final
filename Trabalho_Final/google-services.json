@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "741947499355",
+    "project_id": "trabalhofinal-c2fc6",
+    "storage_bucket": "trabalhofinal-c2fc6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:741947499355:android:91fc98cd04bb50729e307e",
+        "android_client_info": {
+          "package_name": "com.fundatec.aula"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0qGs44kh1Iee6LnVKGMZdgRPF9wx9r8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
